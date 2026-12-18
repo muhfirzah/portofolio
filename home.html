@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Muh. Firzah Abi Rafdi</title>
+
+    <script>
+        if (sessionStorage.getItem("sudahLogin") != "ya") {
+            window.location.href = "index.html";
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Firzah</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#kemampuan">Kemampuan</a></li>
+                <li><a href="#website">Website</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+                <li><a href="#" onclick="logout()">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="gambar/foto.profil.jpeg" alt="Foto Profil" width="150">
+
+            <h1>Muh. Firzah Abi Rafdi</h1>
+            <p>Mahasiswa Teknik Informatika di STMIK Bina Mulia Palu.</p>
+
+            <a href="#tentang" class="btn-primary">Tentang Saya</a>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- Tentang Saya -->
+        <section class="container" id="tentang">
+            <div class="section-title">
+                <h2>Tentang Saya</h2>
+            </div>
+
+            <div class="tentang-grid">
+                <div class="tentang-teks">
+                    <p>Nama saya <strong>Muh. Firzah Abi Rafdi</strong>. Saya mahasiswa Teknik Informatika di STMIK Bina Mulia Palu, kelas TI 7 A.</p>
+                    <p>Saya belajar membuat website menggunakan HTML, CSS, dan JavaScript. Website ini saya buat untuk tugas UAS mata kuliah Pemrograman Web Lanjutan.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Biodata</h3>
+                    <table>
+                        <tr>
+                            <th>Nama</th>
+                            <td>Muh. Firzah Abi Rafdi</td>
+                        </tr>
+                        <tr>
+                            <th>NIM</th>
+                            <td>20230302018</td>
+                        </tr>
+                        <tr>
+                            <th>Kampus</th>
+                            <td>STMIK Bina Mulia Palu</td>
+                        </tr>
+                        <tr>
+                            <th>Jurusan</th>
+                            <td>Teknik Informatika</td>
+                        </tr>
+                        <tr>
+                            <th>Kelas</th>
+                            <td>TI 7 A</td>
+                        </tr>
+                        <tr>
+                            <th>Alamat</th>
+                            <td>Palu, Sulawesi Tengah</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kemampuan -->
+        <section class="container" id="kemampuan">
+            <div class="section-title">
+                <h2>Kemampuan</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>HTML</h3>
+                    <p>Bisa membuat struktur halaman web dengan heading, paragraf, gambar, tabel, dan form.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>CSS</h3>
+                    <p>Bisa mengatur warna, jarak, ukuran, dan membuat tampilan responsive dengan media query.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>JavaScript</h3>
+                    <p>Bisa membuat fungsi sederhana, validasi form, dan memahami percabangan.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>GitHub</h3>
+                    <p>Bisa menyimpan file website di GitHub dan mengonlinekannya dengan GitHub Pages.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Website -->
+        <section class="container" id="website">
+            <div class="section-title">
+                <h2>Website Saya</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Website Radja Barber</h3>
+                    <p>Website profil usaha barbershop Radja Barber. Berisi informasi layanan dan kontak. Dibuat dengan HTML, CSS, dan JavaScript.<br>
+                    <a href="https://radjabarber.my.id" target="_blank">Kunjungi radjabarber.my.id</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section class="container" id="kontak">
+            <div class="section-title">
+                <h2>Kontak</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Email</h3>
+                    <p><a href="mailto:firzah66@gmail.com">firzah66@gmail.com</a></p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>WhatsApp</h3>
+                    <p><a href="https://wa.me/6282316690225" target="_blank">0823-1669-0225</a></p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Instagram</h3>
+                    <p><a href="https://instagram.com/muhfirzah_" target="_blank">@muhfirzah_</a></p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>GitHub</h3>
+                    <p><a href="https://github.com/muhfirzah" target="_blank">github.com/muhfirzah</a></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Muh. Firzah Abi Rafdi.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
